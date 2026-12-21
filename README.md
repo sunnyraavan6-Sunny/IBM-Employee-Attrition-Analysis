@@ -51,7 +51,9 @@ Steps in Excel:
 The file "sql/SQL_Script.sql" contains the main queries used to reproduce the Excel pivots in MySQL.
 Key queries include:
 
-- Overall attrition rate-- 
+- Overall attrition rate--
+
+  
 SELECT
   COUNT(*) AS total_employees,
   SUM(CASE WHEN Attrition = 'Yes' THEN 1 ELSE 0 END) AS left_company,
