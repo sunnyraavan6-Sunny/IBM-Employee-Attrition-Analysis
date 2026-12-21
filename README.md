@@ -63,6 +63,8 @@ FROM employees;
        -- Step 2 — Analysis queries-- 
 
 -- Q1: Attrition rate by department
+
+
 SELECT Department,
        COUNT(*) AS total,
        SUM(CASE WHEN Attrition = 'Yes' THEN 1 ELSE 0 END) AS left_count,
@@ -72,6 +74,8 @@ GROUP BY Department
 ORDER BY attrition_pct DESC;
 
 -- Q2: Does salary affect attrition?
+
+
 SELECT
   CASE
     WHEN MonthlyIncome < 3000 THEN 'Low (under 3k)'
@@ -86,6 +90,8 @@ GROUP BY salary_band
 ORDER BY attrition_pct DESC;
 
 -- Q3: Overtime and attrition — biggest factor?
+
+
 SELECT OverTime,
        COUNT(*) AS employees,
        SUM(CASE WHEN Attrition = 'Yes' THEN 1 ELSE 0 END) AS left_count,
@@ -94,6 +100,8 @@ FROM employees
 GROUP BY OverTime;
 
 -- Q4: Job satisfaction vs attrition
+
+
 SELECT JobSatisfaction,
        CASE JobSatisfaction
          WHEN 1 THEN 'Low'
@@ -108,6 +116,8 @@ GROUP BY JobSatisfaction
 ORDER BY JobSatisfaction;
 
 -- Q5: Work-life balance impact
+
+
 SELECT WorkLifeBalance,
        CASE WorkLifeBalance
          WHEN 1 THEN 'Bad'
@@ -122,6 +132,8 @@ GROUP BY WorkLifeBalance
 ORDER BY WorkLifeBalance;
 
 -- Q6: Age group analysis
+
+
 SELECT
   CASE
     WHEN Age < 25 THEN 'Under 25'
@@ -137,6 +149,8 @@ GROUP BY AgeBand
 ORDER BY attrition_pct DESC;
 
 -- Q7: Years since promotion — do stuck employees leave?
+
+
 SELECT
   CASE
     WHEN YearsSinceLastPromotion = 0 THEN 'Just promoted'
@@ -151,6 +165,8 @@ GROUP BY promotion_gap
 ORDER BY attrition_pct DESC;
 
 -- Q8: Profile of employees most likely to leave
+
+
 SELECT
   Department,
   JobRole,
