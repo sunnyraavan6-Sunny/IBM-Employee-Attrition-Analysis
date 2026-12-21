@@ -198,7 +198,7 @@ These insights feed into the recommendations documented in docs/Final Project Re
 ---
 
 ## 🧾 BA-Style Report
-The file "docs/Final Project Report.pdf" summarizes the project like a Business Analyst would:
+The file "Final Project Report.pdf" summarizes the project like a Business Analyst would:
 * Problem statement
 * Methods (how attrition rate was calculated, what segments were analyzed)
 * Key findings
