@@ -43,15 +43,6 @@ Steps in Excel:
         - Department
         - Gender
         - Marital Status
-      
-To view the dashboard, open "excel DashBoard/hr_analytics Cleaned.xlsx" and go to the Dashboard sheet.
-
-![HR Attrition Dashboard](DashBoard.png)
-
-To view the dashboard, open "PowerBI DashBoard/PowerBI.png" 
-
-![HR Attrition Dashboard](PowerBI.png)
-
 
 ---
 
